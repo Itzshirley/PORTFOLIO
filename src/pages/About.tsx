@@ -1,5 +1,5 @@
 import Icon from '../components/Icon';
-import portrait from '../assets/images/Shirleyportrait.jpeg';
+import portrait from '../assets/images/portfolio-portrait.jpeg';
 
 const skills = [['HTML', 90], ['CSS', 85], ['JavaScript', 85], ['TypeScript', 75], ['React', 85], ['Python', 80], ['Django', 80], ['PHP', 80], ['MySQL', 80], ['Git & GitHub', 85]] as const;
 
