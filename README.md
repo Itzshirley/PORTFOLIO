@@ -1,10 +1,12 @@
 # Shirley Achungo · Portfolio
 
-[Visit the portfolio](https://my-portfolio-shirleys.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/shirley-achungo-a61a28404/)
+[Visit the portfolio](https://itzshirley.github.io/PORTFOLIO/) · [LinkedIn](https://www.linkedin.com/in/shirley-achungo-a61a28404/)
 
 A responsive React and TypeScript site for my web development and ICT support work. Each case study includes an implementation note and a direct link to the source. The HerDaily example uses local component state, so visitors can try the completion workflow without an account.
 
 ## Development
+
+The public site is served from the `gh-pages` branch. Build for that subdirectory with `npm run build -- --base=/PORTFOLIO/` and publish the generated index, assets and recipes.webp to that branch.
 
 Use Node.js 24 and npm. Run `npm ci` followed by `npm run dev`. For a production check run `npm run build` and `npm run preview`.
 

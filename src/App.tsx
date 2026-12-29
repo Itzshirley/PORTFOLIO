@@ -44,7 +44,7 @@ function Projects() {
     {examples.map(({title,repo,text,stack,detail,demo},i) =>
       <article key={repo}>
         <div className={'visual v'+i}>
-          {i===0 ? <img src="/recipes.webp" alt="Share Your Dish homepage with a selection of recipes" /> :
+          {i===0 ? <img src={import.meta.env.BASE_URL + "recipes.webp"} alt="Share Your Dish homepage with a selection of recipes" /> :
            i===1 ? <><Planner/><small>Interactive example · Try a checkbox</small></> :
            <div className="board" aria-label="Example of a task moving through TeamIT">
              {['Pending','In progress','Review','Completed'].map((state,index)=>
